@@ -17,6 +17,14 @@ Aegis ハブ (aegis-alert-system) の `src/sources/lightning.ts` /
   同じ実況フレームの再巡回ではタイルを取り直さない
 - 型 (`types`): `LightningEvent` / `LightningDraft` / `LightningLevel` /
   `LightningMunicipality` (封筒 `A2sEventBase` は aegis-lib-core が正)
+- 同梱マスター (`data/master/`): 市区町村の代表点・境界ポリゴンと
+  都道府県界ポリゴン (市区町村 1,898 件・都道府県 47 件)。典拠は
+  国土数値情報 (行政区域データ) N03-2024 (国土交通省、国土数値情報
+  ダウンロードサービス https://nlftp.mlit.go.jp/ksj/) であり、
+  「国土数値情報（行政区域データ）N03-2024」（国土交通省）をもとに
+  加工して作成したもの (市区町村ポリゴンの Douglas-Peucker 簡略化
+  等を含む。生成手順は Aegis ハブ aegis-alert-system の
+  `scripts/generate-municipalities.mjs` 等が正)
 
 依存: `aegis-lib-core` (User-Agent)
 
